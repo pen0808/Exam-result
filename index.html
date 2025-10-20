@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam Results Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="dashboard-header">
+      <div class="school-logo">
+        <img src="./img/plogo.png">
+      </div>
+      <div class="title">
+        <h1>Student Exam Results Dashboard</h1>
+        <p>Student ID: S98765 | Term: Spring 2025</p>
+      </div>
+      <div class="student-pic">
+        <div>
+          <p>steph Fish</p>
+        </div>
+        
+        <div class="pic">
+          <img src="./img/Exam profile.jpg">
+        </div>
+      </div>  
+    </header>
+    <div class="dashboard-container">
+        
+      <section class="subject-list-panel">
+        <h2>📚 Steph Fish</h2>
+        <ul class="subject-list">
+          <li>Home</li>
+          <li>Results</li>
+          <li>Students</li>
+          <li>Finance</li>
+          <li>School bus</li>
+        </ul>
+      </section>
+      <main class="results-main">
+        <section class="grades-table-section">
+          <h2>📊 Detailed Grades Table</h2>
+          <table>
+              <thead>
+                  <tr>
+                      <th>Subject</th>
+                      <th>Total Marks</th>
+                      <th>Marks Obtained</th>
+                      <th>Percentage (%)</th>
+                      <th>Grade</th>
+                      <th>Status</th>
+                  </tr>
+              </thead>
+              <tbody>
+                  <tr>
+                      <td>Mathematics</td>
+                      <td>100</td>
+                      <td>88</td>
+                      <td>88.0%</td>
+                      <td class="grade-A">A</td>
+                      <td class="status-pass">PASS</td>
+                  </tr>
+                  <tr>
+                      <td>Physics</td>
+                      <td>100</td>
+                      <td>72</td>
+                      <td>72.0%</td>
+                      <td class="grade-B">B</td>
+                      <td class="status-pass">PASS</td>
+                  </tr>
+                  <tr>
+                      <td>Chemistry</td>
+                      <td>100</td>
+                      <td>59</td>
+                      <td>59.0%</td>
+                      <td class="grade-C">C</td>
+                      <td class="status-pass">PASS</td>
+                  </tr>
+                  <tr>
+                      <td>English Language</td>
+                      <td>100</td>
+                      <td>91</td>
+                      <td>91.0%</td>
+                      <td class="grade-A">A</td>
+                      <td class="status-pass">PASS</td>
+                  </tr>
+                  <tr>
+                      <td>History</td>
+                      <td>100</td>
+                      <td>45</td>
+                      <td>45.0%</td>
+                      <td class="grade-D">D</td>
+                      <td class="status-fail">FAIL</td>
+                  </tr>
+              </tbody>
+              <tfoot>
+                  <tr>
+                      <td colspan="3">Overall Performance</td>
+                      <td>71.0%</td>
+                      <td>B</td>
+                      <td>4/5 Passed</td>
+                  </tr>
+              </tfoot>
+          </table>
+        </section>
+          
+          <section class="performance-summary-section">
+              <h2>⭐ Performance Summary (Key Metrics)</h2>
+              <div class="summary-grid">
+                  <div class="summary-card total-subjects">
+                      <h3>Total Subjects</h3>
+                      <p>5</p>
+                  </div>
+                  <div class="summary-card average-percent">
+                      <h3>Average Percentage</h3>
+                      <p>71.0%</p>
+                  </div>
+                  <div class="summary-card highest-grade">
+                      <h3>Highest Grade</h3>
+                      <p class="grade-A">A</p>
+                  </div>
+                  <div class="summary-card failed-count">
+                      <h3>Subjects Failed</h3>
+                      <p>1</p>
+                  </div>
+              </div>
+              <div class="summary-notes">
+                  <h3>Notes:</h3>
+                  <p>The student has shown strong performance in Language Arts and Mathematics, achieving an **'A' grade** in both. Improvement is needed in History.</p>
+              </div>
+          </section>
+
+      </main>
+    </div>
+  </body>
+</html>
